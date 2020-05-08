@@ -66,3 +66,36 @@ Specify the style for the major vertical grid line.
 
 #### ChartArea.YGridLineStyle.MinorLineStyle
 Specify the style for the minor vertical grid line.
+
+#### ChartArea.SeriesStyles
+By Default series will be assigned a style from a pool of predefined styles. This property can be used to override the default pool and provide a custom pool. Note that if a style is specified on a series explicitly, it will take preference over the SeriesStyles pool.
+
+```csharp
+var chart = new LineChart(testData.series, testData.labels)
+{
+  Height = 500,
+  Width = 800,
+  ChartArea = { SeriesStyles = new[]
+  {
+      new LineSeriesStyle()
+      {
+          LabelStyle =
+          {
+              Fill = "black", 
+              Size = 3
+          },
+          DataPointLabelPosition = Position.Bottom,
+          ElementStyle =
+          {
+              Fill = "black", 
+              StrokeColor = "green"
+          },
+          MarkerStyle = new MarkerStyle()
+          {
+              StrokeColor = "black",
+              Radius = 3
+          }
+      }, 
+  } }
+};        
+```
