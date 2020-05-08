@@ -5,7 +5,7 @@ _See [Home](https://github.com/Codendaal1120/NetCharts/wiki) for information on 
 The size (height & width) determines the bounds of the chart, displaying or hiding components will scale within these bounds. So the height & width determines the complete size of the chart.
 
 #### Padding
-Set the **left**, **right**, **top**, and **bottom **padding
+Set the **left**, **right**, **top**, and **bottom** padding
 
 #### LineType
 Specify the line type [ Smooth, Curved ]
