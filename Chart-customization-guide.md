@@ -52,6 +52,12 @@ Add padding to the title area
 ## Chart area properties
 This is the main area of the chart.
 
+#### ChartArea.DrawDefaultDataMarkers
+When using the default series style pools, the default data points markers should be drawn. This property is set via the chart constructor.
+
+#### ChartArea.DrawDefaultDataPointLabels
+When using the default series style pools, the default data points labels should be drawn. This property is set via the chart constructor.
+
 #### ChartArea.ChartAreaStyle
 Specify the style for the chart area, not the series. This includes the block sesction.
 
@@ -68,7 +74,7 @@ Specify the style for the major vertical grid line.
 Specify the style for the minor vertical grid line.
 
 #### ChartArea.SeriesStyles
-By Default series will be assigned a style from a pool of predefined styles. This property can be used to override the default pool and provide a custom pool. Note that if a style is specified on a series explicitly, it will take preference over the SeriesStyles pool.
+By default series will be assigned a style from a pool of predefined styles. This property can be used to override the default pool and provide a custom pool. Note that if a style is specified on a series explicitly, it will take preference over the SeriesStyles pool.
 
 ```csharp
 var chart = new LineChart(testData.series, testData.labels)
