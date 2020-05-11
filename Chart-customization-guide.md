@@ -22,7 +22,7 @@ Specify the style for the legend label. Can specify the fill, size and stroke wi
 Add padding to legend area.
 
 ## Axis properties
-Axis properties are nearly identical for X & Y axis.
+_Axis properties are nearly identical for X & Y axis._
 
 #### Axis.LabelStyle
 Specify the style for the label. Setting size to 0 will hide this element.
